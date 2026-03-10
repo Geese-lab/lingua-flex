@@ -1,0 +1,6 @@
+@LinguaFlex_HostAddress = http://localhost:5072
+
+GET {{LinguaFlex_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
