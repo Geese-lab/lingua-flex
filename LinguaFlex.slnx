@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="LinguaFlex/LinguaFlex.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="LF.ML/LF.ML.csproj" />
+  <Project Path="LF.Tests/LF.Tests.csproj" />
+  <Project Path="LinguaFlex/LF.API.csproj" />
 </Solution>
